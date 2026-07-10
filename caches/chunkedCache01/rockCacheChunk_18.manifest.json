@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "source": "rockCacheChunk_18.usda",
+  "source_meters_per_unit": 1.0,
+  "up_axis": "Y",
+  "instancers": [
+    {
+      "name": "instancer",
+      "file": "rockCacheChunk_18.instancer.godot.json",
+      "instance_count": 2401,
+      "prototypes": [
+        "rockBig",
+        "rockLarge",
+        "rockMedium",
+        "rockSmall"
+      ],
+      "instancer_transform": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

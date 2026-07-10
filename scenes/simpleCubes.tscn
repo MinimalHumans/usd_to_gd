@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://p0ipg1gfnl1l"]
+
+[ext_resource type="Script" uid="uid://doojdiusx6xsg" path="res://tools/ScatterImporter.gd" id="1_cwexo"]
+[ext_resource type="Script" uid="uid://cs7b0cj1sb3i6" path="res://tools/ScatterPrototype.gd" id="2_t5p23"]
+[ext_resource type="ArrayMesh" uid="uid://dfyigboaeufdf" path="res://geo/baseCube.obj" id="3_rbk0o"]
+[ext_resource type="ArrayMesh" uid="uid://01r8kdh1nuym" path="res://geo/tallCube.obj" id="4_cnm5m"]
+
+[sub_resource type="Resource" id="Resource_4pmfi"]
+resource_name = "cube"
+script = ExtResource("2_t5p23")
+tag = "cube"
+mesh = ExtResource("3_rbk0o")
+
+[sub_resource type="Resource" id="Resource_qflsh"]
+resource_name = "tallCube"
+script = ExtResource("2_t5p23")
+tag = "tallCube"
+mesh = ExtResource("4_cnm5m")
+
+[sub_resource type="MultiMesh" id="MultiMesh_dh2l2"]
+transform_format = 1
+instance_count = 11
+mesh = ExtResource("3_rbk0o")
+buffer = PackedFloat32Array(0.4550354, 0, -0.4470219, -0.362884, 0, 0.637876, 0, 0, 0.4470219, 0, 0.4550354, 0.081692, 0.40522498, 0, 0.46167752, 0.029363, 0, 0.614291, 0, 0, -0.46167752, 0, 0.40522498, -0.404355, 0.62847537, 0, -0.4020121, 0.069065, 0, 0.746053, 0, 0, 0.4020121, 0, 0.62847537, 0.267302, -0.61405367, 0, -0.04547175, 0.335228, 0, 0.615735, 0, 0, 0.04547175, 0, -0.61405367, -0.300293, -0.6051246, 0, -0.18555608, -0.202727, 0, 0.632935, 0, 0, 0.18555608, 0, -0.6051246, 0.197056, -0.23215237, 0, 0.93112993, 0.090418, 0, 0.959634, 0, 0, -0.93112993, 0, -0.23215237, 0.483748, -0.60262406, 0, 0.19111156, 0.440992, 0, 0.632202, 0, 0, -0.19111156, 0, -0.60262406, -0.467277, -0.36912593, 0, 0.8171008, -0.143063, 0, 0.896609, 0, 0, -0.8171008, 0, -0.36912593, 0.477683, 0.72772497, 0, 0.18359907, -0.493884, 0, 0.750528, 0, 0, -0.18359907, 0, 0.72772497, -0.284806, -0.13601464, 0, -0.7667231, -0.327041, 0, 0.778694, 0, 0, 0.7667231, 0, -0.13601464, 0.473039, 0.5745881, 0, 0.18222046, 0.485302, 0, 0.60279, 0, 0, -0.18222046, 0, 0.5745881, 0.126288)
+
+[sub_resource type="MultiMesh" id="MultiMesh_kxiw0"]
+transform_format = 1
+instance_count = 11
+mesh = ExtResource("4_cnm5m")
+buffer = PackedFloat32Array(0.18363516, 0, 0.74523234, -0.108433, 0, 0.767524, 0, 0, -0.74523234, 0, 0.18363516, -0.053929, 0.6544532, 0, -0.01131545, 0.08741, 0, 0.654551, 0, 0, 0.01131545, 0, 0.6544532, -0.137016, -0.7642133, 0, 0.6273505, 0.280126, 0, 0.988732, 0, 0, -0.6273505, 0, -0.7642133, 0.488432, -0.6002956, 0, 0.012321217, -0.318198, 0, 0.600422, 0, 0, -0.012321217, 0, -0.6002956, -0.402309, 0.14152224, 0, 0.7606719, -0.299329, 0, 0.773725, 0, 0, -0.7606719, 0, 0.14152224, -0.167073, -0.18858579, 0, 0.57371485, -0.422776, 0, 0.603915, 0, 0, -0.57371485, 0, -0.18858579, 0.273468, 0.43650025, 0, 0.5088495, 0.255144, 0, 0.670418, 0, 0, -0.5088495, 0, 0.43650025, 0.185573, -0.74839604, 0, -0.04246728, 0.472081, 0, 0.7496, 0, 0, 0.04246728, 0, -0.74839604, 0.382628, -0.60016525, 0, -0.014444307, 0.407051, 0, 0.600339, 0, 0, 0.014444307, 0, -0.60016525, -0.111752, -0.7352061, 0, 0.21099685, -0.104139, 0, 0.764884, 0, 0, -0.21099685, 0, -0.7352061, -0.27708, 0.42165285, 0, 0.7148398, 0.080061, 0, 0.829932, 0, 0, -0.7148398, 0, 0.42165285, 0.073669)
+
+[node name="Node3D" type="Node3D" unique_id=740493760]
+
+[node name="ScatterImporter" type="Node3D" parent="." unique_id=1873898512]
+script = ExtResource("1_cwexo")
+manifest_path = "res://caches/cache_01/pointCache02.manifest.json"
+bindings = Array[ExtResource("2_t5p23")]([SubResource("Resource_4pmfi"), SubResource("Resource_qflsh")])
+use_placeholder_boxes = false
+metadata/_custom_type_script = "uid://doojdiusx6xsg"
+
+[node name="instancer" type="Node3D" parent="ScatterImporter" unique_id=11716262]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+
+[node name="instancer__cube" type="MultiMeshInstance3D" parent="ScatterImporter/instancer" unique_id=1338249443]
+multimesh = SubResource("MultiMesh_dh2l2")
+
+[node name="instancer__tallCube" type="MultiMeshInstance3D" parent="ScatterImporter/instancer" unique_id=563063270]
+multimesh = SubResource("MultiMesh_kxiw0")

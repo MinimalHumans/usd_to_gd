@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "source": "pointCache02.usda",
+  "source_meters_per_unit": 0.01,
+  "up_axis": "Y",
+  "instancers": [
+    {
+      "name": "instancer",
+      "file": "pointCache02.instancer.godot.json",
+      "instance_count": 22,
+      "prototypes": [
+        "cube",
+        "tallCube"
+      ],
+      "instancer_transform": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}
